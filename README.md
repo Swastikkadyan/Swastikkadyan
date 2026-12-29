@@ -1,14 +1,14 @@
 <!--
   Profile README for @Swastikkadyan
-  A clean, project-first profile. Add verified skills and links as they become available.
+  A clean, project-first profile.
 -->
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B1A,45:312E81,100:0891B2&text=SWASTIK%20KADYAN&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Curious%20mind%20%E2%80%A2%20Building%20with%20purpose%20%E2%80%A2%20Always%20learning&descSize=14&descAlignY=60" width="100%" alt="Swastik Kadyan banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B1A,45:312E81,100:0891B2&text=SWASTIK%20KADYAN&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Thapar%20Student%20%E2%80%A2%20Computer%20Engineering%20%E2%80%A2%20Always%20Learning&descSize=14&descAlignY=60" width="100%" alt="Swastik Kadyan banner" />
 
   <h3>Hey, I'm Swastik 👋</h3>
-  <p><strong>Developer in progress | Exploring technology through hands-on projects</strong></p>
+  <p><strong>2nd-year Computer Engineering student at Thapar | Developer in progress</strong></p>
 
   <a href="https://github.com/Swastikkadyan?tab=repositories">
     <img src="https://img.shields.io/badge/Explore-My%20Repositories-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
@@ -26,12 +26,13 @@
 
 ## 👨‍💻 About me
 
-I'm interested in learning how software and data-driven technology can solve practical problems. I use projects to explore new concepts, strengthen my fundamentals, and turn what I learn into working implementations.
+I'm a **second-year Computer Engineering (COE) student at Thapar Institute of Engineering & Technology**. I'm interested in learning how software and data-driven technology can solve practical problems. I use projects to explore new concepts, strengthen my fundamentals, and turn what I learn into working implementations.
 
+- 🎓 Pursuing **Computer Engineering (COE)** at **Thapar Institute of Engineering & Technology**.
 - 🔬 Currently exploring **EMG (electromyography) signal preprocessing**.
 - 🧩 Interested in understanding the complete journey from raw data to useful results.
 - 🌱 Focused on learning by building, experimenting, and improving.
-- 🤝 Always glad to connect with fellow learners and developers.
+- 🤝 Always glad to connect with fellow students, learners, and developers.
 
 ## 🚀 Featured work
 
@@ -51,6 +52,7 @@ A hands-on project exploring the preprocessing of electromyography (EMG) signals
 
 | Focus | What I'm working towards |
 |---|---|
+| Computer Engineering | Strengthening core computing and engineering fundamentals |
 | Programming fundamentals | Writing clearer, more maintainable code |
 | Data and signals | Understanding how raw signals can be prepared for analysis |
 | Project development | Building practical projects and documenting the process |
