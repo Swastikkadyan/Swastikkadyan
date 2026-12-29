@@ -10,6 +10,7 @@
 
   <a href="https://github.com/Swastikkadyan?tab=repositories"><img src="https://img.shields.io/badge/Explore%20Projects-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects" /></a>
   <a href="https://www.linkedin.com/in/swastik-kadyan-92079337a/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/SwastiKadyan/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a>
   <a href="mailto:swastikkadyan@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
   <br/><br/>
@@ -70,6 +71,18 @@ A hands-on project exploring the preprocessing of electromyography (EMG) signals
 
 [**View repository →**](https://github.com/Swastikkadyan/emg-preprocessing-)
 
+## 🧩 LeetCode & problem solving
+
+I use LeetCode to practice data structures, algorithms, and structured problem solving.
+
+<div align="center">
+  <a href="https://leetcode.com/u/SwastiKadyan/">
+    <img src="https://img.shields.io/badge/Visit%20my%20LeetCode%20profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="Visit my LeetCode profile" />
+  </a>
+</div>
+
+[**View my LeetCode profile →**](https://leetcode.com/u/SwastiKadyan/)
+
 ## 📚 What I'm focusing on
 
 | Area | Current direction |
@@ -97,6 +110,7 @@ A hands-on project exploring the preprocessing of electromyography (EMG) signals
 
   <a href="https://github.com/Swastikkadyan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/swastik-kadyan-92079337a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/SwastiKadyan/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="mailto:swastikkadyan@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 
   <br/>
