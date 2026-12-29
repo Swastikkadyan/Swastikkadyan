@@ -1,87 +1,86 @@
 <!--
   Profile README for @Swastikkadyan
-  Edit the "About me" and "Tech stack" sections as your skills and interests evolve.
+  A clean, project-first profile. Add verified skills and links as they become available.
 -->
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:312E81,100:0891B2&height=210&section=header&text=Swastik%20Kadyan&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Building%20%7C%20Learning%20%7C%20Exploring&descAlignY=58&descSize=16" width="100%" alt="Swastik Kadyan profile banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B1A,45:312E81,100:0891B2&text=SWASTIK%20KADYAN&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Curious%20mind%20%E2%80%A2%20Building%20with%20purpose%20%E2%80%A2%20Always%20learning&descSize=14&descAlignY=60" width="100%" alt="Swastik Kadyan banner" />
 
-  <h3>Hi there, I'm Swastik 👋</h3>
-  <p><em>Curious builder · Lifelong learner · Open to meaningful collaborations</em></p>
+  <h3>Hey, I'm Swastik 👋</h3>
+  <p><strong>Developer in progress | Exploring technology through hands-on projects</strong></p>
 
-  <p>
-    <a href="https://github.com/Swastikkadyan">
-      <img src="https://komarev.com/ghpvc/?username=Swastikkadyan&style=for-the-badge&color=312E81&label=PROFILE+VIEWS" alt="Profile views" />
-    </a>
-    <a href="https://github.com/Swastikkadyan?tab=followers">
-      <img src="https://img.shields.io/github/followers/Swastikkadyan?style=for-the-badge&logo=github&color=0891B2&labelColor=0B1020" alt="GitHub followers" />
-    </a>
-  </p>
+  <a href="https://github.com/Swastikkadyan?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-My%20Repositories-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
+  </a>
+  <a href="https://github.com/Swastikkadyan?tab=followers">
+    <img src="https://img.shields.io/github/followers/Swastikkadyan?style=for-the-badge&logo=github&label=Followers&color=312E81" alt="GitHub followers" />
+  </a>
 
-  <p>
-    <a href="https://github.com/Swastikkadyan">GitHub</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/Swastikkadyan?tab=repositories">Repositories</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/Swastikkadyan/emg-preprocessing-">Featured project</a>
-  </p>
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=Swastikkadyan&style=flat-square&color=0891B2&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
 ---
 
-## ✨ About me
+## 👨‍💻 About me
 
-- 🔬 Exploring **EMG (electromyography) signal preprocessing** through a hands-on project.
-- 🧠 Interested in learning how technology can help solve real-world problems.
-- 🛠️ I enjoy experimenting, building, and improving one step at a time.
-- 🤝 Open to connecting with developers, learners, and collaborators.
+I'm interested in learning how software and data-driven technology can solve practical problems. I use projects to explore new concepts, strengthen my fundamentals, and turn what I learn into working implementations.
 
-> **My approach:** Stay curious, keep building, and make progress every day.
+- 🔬 Currently exploring **EMG (electromyography) signal preprocessing**.
+- 🧩 Interested in understanding the complete journey from raw data to useful results.
+- 🌱 Focused on learning by building, experimenting, and improving.
+- 🤝 Always glad to connect with fellow learners and developers.
 
-## 🚀 Featured project
+## 🚀 Featured work
 
 <div align="center">
-
   <a href="https://github.com/Swastikkadyan/emg-preprocessing-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Swastikkadyan&repo=emg-preprocessing-&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=8B9CFF&icon_color=22D3EE" alt="EMG preprocessing repository card" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Swastikkadyan&repo=emg-preprocessing-&theme=tokyonight&hide_border=true&bg_color=080B1A&title_color=8B9CFF&icon_color=22D3EE" alt="EMG preprocessing project card" />
   </a>
-
 </div>
 
-**EMG Preprocessing** — a project focused on preprocessing electromyography (EMG) signals. Visit the repository for its current implementation and details.
+### EMG Preprocessing
 
-## 📊 GitHub at a glance
+A hands-on project exploring the preprocessing of electromyography (EMG) signals. The repository is the best place to follow the implementation as it develops.
+
+[**Explore the project →**](https://github.com/Swastikkadyan/emg-preprocessing-)
+
+## 🧭 Current learning focus
+
+| Focus | What I'm working towards |
+|---|---|
+| Programming fundamentals | Writing clearer, more maintainable code |
+| Data and signals | Understanding how raw signals can be prepared for analysis |
+| Project development | Building practical projects and documenting the process |
+| Collaboration | Learning from other developers and contributing where I can |
+
+## 📈 GitHub dashboard
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Swastikkadyan&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=8B9CFF&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swastikkadyan&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=8B9CFF&text_color=C9D1D9" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Swastikkadyan&show_icons=true&hide_border=true&theme=tokyonight&bg_color=080B1A&title_color=8B9CFF&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swastikkadyan&layout=compact&hide_border=true&theme=tokyonight&bg_color=080B1A&title_color=8B9CFF&text_color=C9D1D9" alt="Most used languages" />
 </div>
 
 <div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Swastikkadyan&theme=tokyonight&hide_border=true&background=0B1020&ring=8B9CFF&fire=22D3EE&currStreakLabel=8B9CFF" alt="GitHub contribution streak" />
+  <img width="75%" src="https://streak-stats.demolab.com?user=Swastikkadyan&theme=tokyonight&hide_border=true&background=080B1A&ring=8B9CFF&fire=22D3EE&currStreakLabel=8B9CFF" alt="GitHub contribution streak" />
 </div>
 
-## 🌱 What I'm focused on
-
-- Strengthening my development fundamentals.
-- Learning through practical projects.
-- Making my projects clearer, more useful, and easier to explore.
-
-## 🤝 Let's connect
-
-I'm always happy to meet people who enjoy learning, building, and sharing ideas.
+## 🌐 Find me on GitHub
 
 <div align="center">
 
   <a href="https://github.com/Swastikkadyan">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Swastikkadyan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+  </a>
+  <a href="https://github.com/Swastikkadyan?tab=repositories">
+    <img src="https://img.shields.io/badge/Projects-View%20Repositories-312E81?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
 
   <br/><br/>
-  <sub>✨ Thanks for stopping by. Keep creating!</sub>
+  <sub>Thanks for visiting — keep learning, keep building. ✨</sub>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:0B1020&height=100&section=footer" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0891B2,55:312E81,100:080B1A" width="100%" alt="" />
 
 </div>
